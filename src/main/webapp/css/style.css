@@ -1,0 +1,236 @@
+/* ==============================
+   Reset & Base
+============================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
+  background: linear-gradient(180deg, #e0f7f5 0%, #e3f2fd 100%);
+  color: #333;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.outerWrapper {
+  width: 100%;
+  max-width: 500px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 150, 136, 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ==============================
+   Header / Footer
+============================== */
+header.wrapper,
+footer.wrapper {
+  background: linear-gradient(90deg, #00c4b4, #2196f3);
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+header .logo img {
+  width: 140px;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* ==============================
+   Main
+============================== */
+main.wrapper {
+  padding: 1.5rem;
+}
+
+/* ==============================
+   Buttons
+============================== */
+.nav_btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #00c853, #00acc1);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 0.8rem 1.5rem;
+  margin: 0.3rem;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.nav_btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 172, 193, 0.4);
+  opacity: 0.95;
+}
+
+/* ==============================
+   Form
+============================== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+label {
+  font-weight: bold;
+  color: #00796b;
+}
+
+input[type="text"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 2px solid #b2dfdb;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #26a69a;
+  outline: none;
+  background: #f1fdfb;
+}
+
+/* ==============================
+   List
+============================== */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f1fdfb;
+  border: 1px solid #b2dfdb;
+  border-radius: 12px;
+  margin: 0.5rem 0;
+  padding: 0.8rem;
+  transition: all 0.3s ease;
+}
+
+li a {
+  color: #00796b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+li:hover {
+  background: #e0f2f1;
+  transform: scale(1.02);
+}
+
+/* ==============================
+   Messages & Info
+============================== */
+.msg_info {
+  background: #e0f7fa;
+  color: #00796b;
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.error p {
+  color: #e53935;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* ==============================
+   Responsive
+============================== */
+@media (max-width: 480px) {
+  body {
+    background: #f0fdfd;
+  }
+
+  .outerWrapper {
+    border-radius: 0;
+    max-width: 100%;
+    height: 100vh;
+  }
+
+  header.wrapper,
+  footer.wrapper {
+    font-size: 0.9rem;
+  }
+
+  .nav_btn {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
+  }
+}
+
+.review-detail-card {
+  background: #f1fdfb;
+  border: 1px solid #b2dfdb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.review-detail-card:hover {
+  transform: scale(1.01);
+}
+
+.review-title {
+  font-size: 1.5rem;
+  color: #004d40;
+  margin-bottom: 1rem;
+}
+
+.review-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: #00796b;
+  margin-bottom: 1rem;
+}
+
+.review-comment {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+}
+
+.back-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #00c853, #00acc1);
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
